@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Список задач</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main>
+    <h1>Список задач</h1>
+    <form id="task-form" class="task-form" novalidate>
+      <input
+        id="task-input"
+        type="text"
+        placeholder="Новая задача..."
+        autocomplete="off"
+        maxlength="120"
+      >
+      <button type="submit">Добавить</button>
+    </form>
+    <p id="form-error" class="error" role="alert"></p>
+
+    <div class="filters">
+      <button data-filter="all" class="filter active">Все</button>
+      <button data-filter="active" class="filter">Активные</button>
+      <button data-filter="done" class="filter">Выполненные</button>
+    </div>
+
+    <ul id="task-list" class="task-list"></ul>
+    <p id="empty-message" class="empty hidden">Задач пока нет</p>
+
+    <footer class="stats">
+      Всего: <span id="stat-total">0</span> |
+      Активных: <span id="stat-active">0</span> |
+      Выполнено: <span id="stat-done">0</span>
+    </footer>
+  </main>
+
+  <!-- Подключение как ES-модуль -->
+  <script type="module" src="./JS/main.js"></script>
+</body>
+</html>
