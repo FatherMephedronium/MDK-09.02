@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Учёт личной библиотеки</title>
+</head>
+<body>
+    <h1>Моя библиотека</h1>
+
+    <form id="book-form">
+        <input name="title" placeholder="Название" required>
+        <input name="author" placeholder="Автор">
+        <input name="year" type="number" placeholder="Год" min="0">
+        <button type="submit">Добавить</button>
+    </form>
+
+    <div>
+        <input id="search" placeholder="Поиск по названию или автору">
+        <label><input id="only-unread" type="checkbox"> Только непрочитанные</label>
+    </div>
+
+    <p id="stats"></p>
+    <ul id="book-list"></ul>
+
+    <script type="module" src="js/ui.js"></script>
+</body>
+</html>
