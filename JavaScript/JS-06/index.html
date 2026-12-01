@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Список задач — безопасная версия</title>
+</head>
+<body>
+
+<h1>Список задач</h1>
+
+<form id="task-form">
+    <label>
+        Название задачи:
+        <input type="text" id="task-title" name="title" maxlength="80" required>
+    </label>
+    <label>
+        Приоритет:
+        <select id="task-priority" name="priority">
+            <option value="low">Низкий</option>
+            <option value="normal" selected>Обычный</option>
+            <option value="high">Высокий</option>
+        </select>
+    </label>
+    <label>
+        Ссылка (необязательно):
+        <input type="url" id="task-link" name="link" placeholder="https://example.com">
+    </label>
+    <button type="submit">Добавить</button>
+</form>
+
+<p id="status" role="status"></p>
+
+<ul id="task-list"></ul>
+
+<hr>
+
+<button type="button" id="clear-btn">Очистить всё</button>
+
+<script src="app.js"></script>
+</body>
+</html>
