@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Каталог товаров</title>
+</head>
+<body>
+    <h1>Каталог товаров</h1>
+
+    <section>
+        <h2>Импорт JSON</h2>
+        <textarea id="json-input" rows="8" cols="60"
+            placeholder='[{"id":1,"name":"Мышь","price":1500,"available":true}]'></textarea>
+        <div>
+            <button id="import-btn">Импортировать</button>
+            <button id="save-btn">Сохранить в localStorage</button>
+            <button id="load-btn">Загрузить из localStorage</button>
+            <button id="clear-btn">Сбросить хранилище</button>
+        </div>
+        <p id="status" role="status"></p>
+    </section>
+
+    <section>
+        <h2>Товары</h2>
+        <ul id="product-list"></ul>
+    </section>
+
+    <script type="module" src="./dist/main.js"></script>
+</body>
+</html>
