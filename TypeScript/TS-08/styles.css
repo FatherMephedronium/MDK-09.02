@@ -1,0 +1,61 @@
+body {
+  font-family: system-ui, sans-serif;
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.checkbox-label {
+  flex-direction: row;
+  align-items: center;
+}
+
+.actions {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 0.5rem;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+.product-item {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr auto auto auto;
+  gap: 0.75rem;
+  align-items: center;
+  padding: 0.5rem;
+  border-bottom: 1px solid #ddd;
+}
+
+.product-item.featured {
+  background: #fffbe6;
+}
+
+.product-featured {
+  color: #e0a800;
+  visibility: hidden;
+}
+
+.product-item.featured .product-featured {
+  visibility: visible;
+}
+
+.total {
+  font-size: 1.2rem;
+}

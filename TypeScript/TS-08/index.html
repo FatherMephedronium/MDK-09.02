@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Каталог товаров</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <h1>Каталог товаров</h1>
+
+  <form id="product-form" novalidate>
+    <label>
+      Название
+      <input type="text" id="name" name="name" required minlength="1" />
+    </label>
+
+    <label>
+      Категория
+      <select id="category" name="category" required>
+        <option value="">— выберите —</option>
+        <option value="electronics">Электроника</option>
+        <option value="books">Книги</option>
+        <option value="food">Продукты</option>
+      </select>
+    </label>
+
+    <label>
+      Цена
+      <input type="number" id="price" name="price" min="1" step="0.01" required />
+    </label>
+
+    <label>
+      Количество
+      <input type="number" id="quantity" name="quantity" min="1" step="1" required />
+    </label>
+
+    <label class="checkbox-label">
+      <input type="checkbox" id="featured" name="featured" />
+      Рекомендуемый товар
+    </label>
+
+    <div class="actions">
+      <button type="submit" id="submit-btn">Добавить</button>
+      <button type="button" id="cancel-edit" hidden>Отменить редактирование</button>
+    </div>
+  </form>
+
+  <div class="filters">
+    <label>
+      Фильтр по категории
+      <select id="filter-category">
+        <option value="all">Все</option>
+        <option value="electronics">Электроника</option>
+        <option value="books">Книги</option>
+        <option value="food">Продукты</option>
+      </select>
+    </label>
+  </div>
+
+  <p id="counter">Товаров: 0</p>
+
+  <ul id="products"></ul>
+
+  <p class="total">Общая стоимость: <strong id="total">0</strong></p>
+
+  <template id="product-item-template">
+    <li class="product-item">
+      <span class="product-name"></span>
+      <span class="product-category"></span>
+      <span class="product-price"></span>
+      <span class="product-quantity"></span>
+      <span class="product-featured">★</span>
+      <button type="button" class="edit-btn">Редактировать</button>
+      <button type="button" class="delete-btn">Удалить</button>
+    </li>
+  </template>
+
+  <script type="module" src="dist/main.js"></script>
+</body>
+</html>
